@@ -9,6 +9,7 @@ A curated collection of `live-reloading` tools and libraries associated with dif
     - [Blog](https://fungos.github.io/blog/2017/11/20/cr.h-a-simple-c-hot-reload-header-only-library/)
 
 ## C++
+  - [**assembly-repl**](https://github.com/pirate/assembly-repl) - native assembly, LLVM IR, C, C++, and Objective-C REPLs for macOS and Linux
   - [**RuntimeCompiledCPlusPlus**](https://github.com/RuntimeCompiledCPlusPlus/RuntimeCompiledCPlusPlus)
     - [Blog](https://github.com/RuntimeCompiledCPlusPlus/RuntimeCompiledCPlusPlus/wiki)
     - [openFrameworks binding](https://github.com/ofnode/ofLiveApp)
